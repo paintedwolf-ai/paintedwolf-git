@@ -32,3 +32,5 @@ jobs:
     steps:
       - name: Certify original PR commits
         uses: paintedwolf-ai/dco-checker@82d6997588764ead443a819de36ec373b8cbca4f
+        with:
+          ci-workflow: check.yml
