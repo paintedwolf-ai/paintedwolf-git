@@ -1,6 +1,6 @@
 # Painted Wolf Git
 
-Portable Linux Git toolchains for Painted Wolf Code: Git 2.53.0 and Git LFS 3.7.1
+Portable Linux Git toolchains for Painted Wolf Code: Git 2.56.1 and Git LFS 3.8.1
 for linux-amd64 and linux-arm64, built from verified upstream source. One archive per
 architecture runs on every supported family (Debian/Ubuntu, Fedora/RHEL-compatible,
 Arch) with glibc 2.35 or later.
@@ -151,7 +151,7 @@ Painted Wolf Code pins each archive in `lycaon/config/gitengine/pin.yaml`:
 linux-amd64:
   url: "https://github.com/paintedwolf-ai/paintedwolf-git/releases/download/v{git_version}+{build}/paintedwolf-git-{git_version}+{build}-linux-amd64.tar.gz"
   build: "paintedwolf.1"
-  reported_version: "2.53.0"
+  reported_version: "2.56.1"
   sha256: "<sha256 from release.json>"
 ```
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "name": "paintedwolf-git",
-  "git_version": "2.53.0",
-  "lfs_version": "3.7.1",
+  "git_version": "2.56.1",
+  "lfs_version": "3.8.1",
   "revision": 1,
   "glibc_max": "2.35",
   "build_image": "ubuntu:22.04@sha256:5ec03bb3441e8b0bf3b4f9cd4629a1ae763010dc3035bb8da3ae6cf026486401",
@@ -12,24 +12,24 @@
   },
   "sources": {
     "git": {
-      "version": "2.53.0",
-      "url": "https://www.kernel.org/pub/software/scm/git/git-2.53.0.tar.xz",
-      "sha256": "5818bd7d80b061bbbdfec8a433d609dc8818a05991f731ffc4a561e2ca18c653",
+      "version": "2.56.1",
+      "url": "https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz",
+      "sha256": "f0b0bf89264b9bd2e1c640363e7529643989da76281600473c50745cd34a607f",
       "checksum_source": "https://www.kernel.org/pub/software/scm/git/sha256sums.asc",
-      "root": "git-2.53.0",
+      "root": "git-2.56.1",
       "license": "GPL-2.0-only",
       "license_files": ["COPYING", "LGPL-2.1"]
     },
     "git-lfs": {
-      "version": "3.7.1",
-      "url": "https://github.com/git-lfs/git-lfs/releases/download/v3.7.1/git-lfs-v3.7.1.tar.gz",
-      "sha256": "8f56058622edfea1d111e50e9844ef2f5ce670b2dbe4d55d48e765c943af4351",
-      "checksum_source": "https://github.com/git-lfs/git-lfs/releases/download/v3.7.1/sha256sums.asc",
-      "commit": "b84b33847fe6458f36ef521534dc0eac953cb379",
-      "root": "git-lfs-3.7.1",
+      "version": "3.8.1",
+      "url": "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-v3.8.1.tar.gz",
+      "sha256": "1939307bef808580f7c8954ede7072889d7e76721f5d6fdc4ab110bf907330ab",
+      "checksum_source": "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/sha256sums.asc",
+      "commit": "a662a6dbfedf706cfa9fc7a5b7bcc7ba2e2c8a65",
+      "root": "git-lfs-3.8.1",
       "license": "MIT",
       "license_files": ["LICENSE.md"],
-      "vendor_modules_sha256": "bcccf4511203aeb2d13d4437193017849de74c2485147378e74bc30333c9f1ac"
+      "vendor_modules_sha256": "b0157ab40bc8982a17071f57084317438ad92b5de56962a62a2c0e873b2673bb"
     },
     "curl": {
       "version": "8.23.0",
@@ -83,7 +83,7 @@
       {"name": "arch", "image": "archlinux:latest", "platforms": ["linux-amd64"], "prepare": null}
     ],
     "https_remote": "https://github.com/git/git.git",
-    "https_ref": "refs/tags/v2.53.0",
+    "https_ref": "refs/tags/v2.56.1",
     "clone_remote": "https://github.com/octocat/Hello-World.git"
   }
 }
