@@ -45,7 +45,7 @@ git_make=(
   CURL_CFLAGS="-I${DEPS}/include"
   CURL_LDFLAGS="$("${DEPS}/bin/curl-config" --static-libs)"
   NO_OPENSSL=YesPlease NO_EXPAT=YesPlease NO_GETTEXT=YesPlease NO_TCLTK=YesPlease
-  NO_PERL=YesPlease NO_PYTHON=YesPlease NO_INSTALL_HARDLINKS=YesPlease RUNTIME_PREFIX=YesPlease
+  NO_PERL=YesPlease NO_PYTHON=YesPlease NO_RUST=YesPlease NO_INSTALL_HARDLINKS=YesPlease RUNTIME_PREFIX=YesPlease
 )
 make -j"${JOBS}" "${git_make[@]}" all
 make "${git_make[@]}" strip install
